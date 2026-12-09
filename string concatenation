@@ -1,0 +1,7 @@
+# String Concatenation Program
+a = "Hello"
+b = "Python"
+c = a + " " + b
+print("First string:", a)
+print("Second string:", b)
+print("Concatenated string:", c)
